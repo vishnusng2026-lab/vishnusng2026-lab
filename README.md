@@ -2,7 +2,7 @@
 
 Business analyst in Hyderabad. I take a process that lives in someone's head, write down what it actually does, and build the version that doesn't need them to remember it.
 
-Currently finishing a BBA, and freelancing in business analysis since 2022.
+Freelancing in business analysis since 2022.
 
 ### What I do
 
